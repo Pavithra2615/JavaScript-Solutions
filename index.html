@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Community Event Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Local Community Event Portal</h1>
+
+<input type="text" id="searchBox" placeholder="Search Event">
+
+<select id="categoryFilter">
+    <option value="All">All</option>
+    <option value="Music">Music</option>
+    <option value="Workshop">Workshop</option>
+</select>
+
+<div id="eventsContainer"></div>
+
+<h2>Register</h2>
+
+<form id="registerForm">
+    <input type="text" name="name" placeholder="Name"><br><br>
+
+    <input type="email" name="email" placeholder="Email"><br><br>
+
+    <select name="event">
+        <option>Music Fest</option>
+        <option>Baking Workshop</option>
+    </select><br><br>
+
+    <button id="registerBtn">Register</button>
+</form>
+
+<p id="message"></p>
+
+<script src="main.js"></script>
+
+</body>
+</html>
